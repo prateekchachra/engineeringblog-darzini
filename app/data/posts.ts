@@ -13,6 +13,16 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "learning-rust-by-needing-it",
+    title: "Learning Rust by needing it at CueSync",
+    excerpt:
+      "Python for the agent work, Rust for catalogue search, and no tutorial. Why Learn X in Y Minutes is the right resource once you already program, the basics of Rust explained from one real 312 line file, and the benchmark that told me my port was slower than the thing it replaced.",
+    date: "2026-12-07",
+    dateLabel: "7 December 2026",
+    readingTime: "15 min read",
+    tags: ["Rust", "Python", "CueSync", "Learning"],
+  },
+  {
     slug: "an-agent-for-sound-design",
     title: "An agent for sound design at react-native-audio-effects",
     excerpt:
