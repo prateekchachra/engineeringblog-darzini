@@ -187,10 +187,8 @@ export default function Page() {
           emailing someone.
         </P>
         <P>
-          Underneath there is a short note from the artist on how the track was made, including
-          whether anything was machine generated and what was played by a person. Several of you
-          now have to answer that question for legal before a placement goes through, so it is
-          declared upfront rather than discovered later.
+          Underneath it there is a short note from the artist about how the track was made, which
+          is usually the thing you would otherwise have to email and ask.
         </P>
         <P>
           You will also find a line on that page admitting that the stem player starts the layers
@@ -201,8 +199,8 @@ export default function Page() {
         <H2>Or just describe the scene</H2>
 
         <P>
-          If you would rather not filter anything, there is an assistant that asks what you are
-          scoring and works from there.
+          If you would rather not filter anything, you can describe the scene instead. It starts
+          by asking what the music is for.
         </P>
 
         <Figure caption="It starts by asking what the music is for, because that decides the licence shape.">
@@ -216,10 +214,10 @@ export default function Page() {
         </Figure>
 
         <P>
-          Film scene, TV episode, trailer, advert, game. That is not decoration, it changes what it
-          looks for. A trailer wants builds and a big ending, a game needs loops and stems, an
-          advert is usually the one with the territory problem. You describe the scene, it comes
-          back with options, and every option has been through the same clearance check as
+          Film scene, TV episode, trailer, advert, game. That is not decoration, it changes what
+          comes back. A trailer wants builds and a big ending, a game needs loops and stems, an
+          advert is usually the one with the territory problem. You say what the scene is doing,
+          you get options, and every one of them has been through the same clearance check as
           everything else.
         </P>
 
