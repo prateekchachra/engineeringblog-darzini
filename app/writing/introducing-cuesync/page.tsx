@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { getPost } from "../../data/posts";
 import { postMetadata } from "../../data/metadata";
+import { profile } from "../../data/profile";
 import ThemeToggle from "../../components/ThemeToggle";
 import {
   A,
@@ -16,8 +17,6 @@ import {
 } from "../../components/Prose";
 
 const post = getPost("introducing-cuesync")!;
-const repo = "https://github.com/prateekchachra/CueSync";
-const linkedin = "https://www.linkedin.com/in/prateekchachra";
 
 export const metadata: Metadata = postMetadata("introducing-cuesync");
 
@@ -262,9 +261,7 @@ export default function Page() {
             Built in Madrid by one person who writes both the code and the music.
           </p>
           <div className="flex flex-wrap gap-3">
-            <A href={repo}>CueSync on GitHub</A>
-            <span className="text-faint">·</span>
-            <A href={linkedin}>Message me on LinkedIn</A>
+            <A href={profile.links.linkedin}>Message me on LinkedIn</A>
           </div>
         </div>
       </article>

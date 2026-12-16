@@ -169,7 +169,10 @@ export const skills = [
 export type Project = {
   name: string;
   repo: string;
-  url: string;
+  /** Public source. Omitted when the repository is private. */
+  url?: string;
+  /** Where to send people when there is no public source to show. */
+  writeup?: string;
   docsUrl?: string;
   npmUrl?: string;
   status?: string;
@@ -189,7 +192,7 @@ export const featuredProject: Project = {
     "https://github.com/prateekchachra/react-native-audio-effects/blob/main/docs/API.md",
   npmUrl: "https://www.npmjs.com/package/react-native-audio-effects",
   status: "Currently building",
-  version: "v1.0.1 on npm · ~520 downloads a month · v2 in development",
+  version: "v2.3.0 on npm · ~1,650 downloads to date",
   tagline: "Real-time audio effects, generators and plugin-style controls for React Native",
   summary:
     "A native audio library for React Native's New Architecture. Load a sound, build an effect chain, and tweak it while it plays, with controls generated from the same parameter definitions the DSP reads, so a knob can never disagree with the effect behind it.",
@@ -215,7 +218,9 @@ export const projects: Project[] = [
   {
     name: "CueSync",
     repo: "prateekchachra/CueSync",
-    url: "https://github.com/prateekchachra/CueSync",
+    // The repository is private, so the card links to the write up instead of
+    // sending everyone to a 404.
+    writeup: "/writing/introducing-cuesync",
     tagline: "Two-sided sync licensing app with an AI music supervisor",
     summary:
       "A sync licensing marketplace connecting musicians with music supervisors. Musicians keep a catalog with posters, platform links and sync-rights metadata; supervisors post briefs and review submissions anonymously. Built with Expo and Supabase.",

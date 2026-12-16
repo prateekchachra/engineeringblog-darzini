@@ -320,16 +320,26 @@ export default function Home() {
                     </h3>
                     <p className="text-sm text-accent mt-1">{project.tagline}</p>
                   </div>
-                  <a
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group inline-flex items-center gap-1.5 shrink-0 px-3 py-1.5 rounded-lg border border-edge bg-surface-2 text-xs font-medium text-muted hover:text-foreground hover:border-accent/40 transition-colors"
-                  >
-                    <GitHubIcon />
-                    View source
-                    <ArrowIcon />
-                  </a>
+                  {project.url ? (
+                    <a
+                      href={project.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group inline-flex items-center gap-1.5 shrink-0 px-3 py-1.5 rounded-lg border border-edge bg-surface-2 text-xs font-medium text-muted hover:text-foreground hover:border-accent/40 transition-colors"
+                    >
+                      <GitHubIcon />
+                      View source
+                      <ArrowIcon />
+                    </a>
+                  ) : project.writeup ? (
+                    <Link
+                      href={project.writeup}
+                      className="group inline-flex items-center gap-1.5 shrink-0 px-3 py-1.5 rounded-lg border border-edge bg-surface-2 text-xs font-medium text-muted hover:text-foreground hover:border-accent/40 transition-colors"
+                    >
+                      Read the write up
+                      <ArrowIcon />
+                    </Link>
+                  ) : null}
                 </div>
 
                 <p className="text-sm text-muted leading-relaxed mb-4">{project.summary}</p>
