@@ -13,6 +13,16 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "introducing-cuesync",
+    title: "Introducing CueSync, for sync licensing folks",
+    excerpt:
+      "Paste the brief exactly as production emailed it and the fields fill themselves in. Search a catalogue by the things that decide a sync rather than by genre. And every track you are shown has already been clearance checked, because a shortlist that looks good and cannot be licensed is worth nothing.",
+    date: "2026-12-16",
+    dateLabel: "16 December 2026",
+    readingTime: "8 min read",
+    tags: ["CueSync", "Sync licensing", "Music", "Product"],
+  },
+  {
     slug: "learning-rust-by-needing-it",
     title: "Learning Rust by needing it at CueSync",
     excerpt:
