@@ -13,14 +13,14 @@ export type Post = {
 
 export const posts: Post[] = [
   {
-    slug: "grokbot-claude-code-codex-antigravity",
-    title: "Grokbot for outreach, Claude for code, Codex for everything after",
+    slug: "comparing-the-different-ais",
+    title: "Comparing the different AIs",
     excerpt:
-      "Four agent tools on one machine, doing four different jobs. Grokbot runs the applications and the outreach, because that work has to continue when I am not at the desk. Claude Code writes the code. Codex debugs, tests, and turns the result into something another person can read. Antigravity I tried and have not found a job for. What sorts them is not which one is smartest.",
+      "Four of them, every day, doing four different jobs. Grokbot sends the applications and the sales email, Claude Code writes the code, Codex finds the bugs and makes anything that has to look presentable, and Antigravity I tried and stopped using. What I go by is not a benchmark score. It is how bad it is when the thing gets it wrong, and whether I will find out.",
     date: "2026-12-16",
     dateLabel: "16 December 2026",
-    readingTime: "11 min read",
-    tags: ["Agents", "Workflow", "Tooling", "Automation"],
+    readingTime: "8 min read",
+    tags: ["Tooling", "Workflow", "Automation", "Claude Code"],
   },
   {
     slug: "introducing-cuesync",

@@ -1,7 +1,7 @@
 import { OG_CONTENT_TYPE, OG_SIZE, renderCard } from "../../og";
 import { getPost } from "../../data/posts";
 
-const post = getPost("grokbot-claude-code-codex-antigravity")!;
+const post = getPost("comparing-the-different-ais")!;
 
 export const alt = post.title;
 export const size = OG_SIZE;
