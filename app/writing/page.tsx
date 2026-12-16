@@ -1,12 +1,29 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { posts } from "../data/posts";
+import { siteName, siteUrl } from "../data/metadata";
 import ThemeToggle from "../components/ThemeToggle";
 
+const title = "Writing";
+const description =
+  "Engineering posts on React Native, audio, performance and observability by Prateek Chachra.";
+
 export const metadata: Metadata = {
-  title: "Writing",
-  description:
-    "Engineering posts on React Native, audio, performance and observability by Prateek Chachra.",
+  title,
+  description,
+  alternates: { canonical: `${siteUrl}/writing` },
+  openGraph: {
+    type: "website",
+    url: `${siteUrl}/writing`,
+    siteName,
+    title,
+    description,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
 };
 
 export default function WritingIndex() {

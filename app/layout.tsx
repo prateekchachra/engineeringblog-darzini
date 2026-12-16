@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { author, siteName, siteUrl } from "./data/metadata";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -11,8 +12,6 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
-
-const siteUrl = "https://engineeringblog.darzini.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -33,11 +32,11 @@ export const metadata: Metadata = {
     "mobile architecture",
     "Prateek Chachra",
   ],
-  authors: [{ name: "Prateek Chachra", url: "https://github.com/prateekchachra" }],
+  authors: [author],
   openGraph: {
     type: "website",
     url: siteUrl,
-    siteName: "Prateek Chachra, Engineering",
+    siteName,
     title: "Prateek Chachra, Senior Software Engineer",
     description:
       "10+ years in React Native, React and TypeScript. Cut app startup from 608 ms to 127 ms; built Datadog tracing that pinpoints bugs to the exact line.",

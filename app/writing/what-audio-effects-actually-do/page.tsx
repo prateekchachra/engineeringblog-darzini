@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getPost } from "../../data/posts";
+import { postMetadata } from "../../data/metadata";
 import { profile } from "../../data/profile";
 import ThemeToggle from "../../components/ThemeToggle";
 import {
@@ -19,16 +20,7 @@ import {
 const post = getPost("what-audio-effects-actually-do")!;
 const repo = "https://github.com/prateekchachra/react-native-audio-effects";
 
-export const metadata: Metadata = {
-  title: post.title,
-  description: post.excerpt,
-  openGraph: {
-    type: "article",
-    title: post.title,
-    description: post.excerpt,
-    publishedTime: post.date,
-  },
-};
+export const metadata: Metadata = postMetadata("what-audio-effects-actually-do");
 
 export default function Page() {
   return (

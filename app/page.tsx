@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import AudioEffectsLogo from "./components/AudioEffectsLogo";
 import ChordSynth from "./components/ChordSynth";
@@ -15,6 +16,10 @@ import {
   education,
   languages,
 } from "./data/profile";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 function SectionHeading({ index, title }: { index: string; title: string }) {
   return (

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { getPost } from "../../data/posts";
+import { postMetadata } from "../../data/metadata";
 import ThemeToggle from "../../components/ThemeToggle";
 import {
   A,
@@ -18,16 +19,7 @@ const post = getPost("introducing-cuesync")!;
 const repo = "https://github.com/prateekchachra/CueSync";
 const linkedin = "https://www.linkedin.com/in/prateekchachra";
 
-export const metadata: Metadata = {
-  title: post.title,
-  description: post.excerpt,
-  openGraph: {
-    type: "article",
-    title: post.title,
-    description: post.excerpt,
-    publishedTime: post.date,
-  },
-};
+export const metadata: Metadata = postMetadata("introducing-cuesync");
 
 export default function Page() {
   return (
