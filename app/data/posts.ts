@@ -13,6 +13,16 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "grokbot-claude-code-codex-antigravity",
+    title: "Grokbot for outreach, Claude for code, Codex for everything after",
+    excerpt:
+      "Four agent tools on one machine, doing four different jobs. Grokbot runs the applications and the outreach, because that work has to continue when I am not at the desk. Claude Code writes the code. Codex debugs, tests, and turns the result into something another person can read. Antigravity I tried and have not found a job for. What sorts them is not which one is smartest.",
+    date: "2026-12-16",
+    dateLabel: "16 December 2026",
+    readingTime: "11 min read",
+    tags: ["Agents", "Workflow", "Tooling", "Automation"],
+  },
+  {
     slug: "introducing-cuesync",
     title: "Introducing CueSync, for sync licensing folks",
     excerpt:
