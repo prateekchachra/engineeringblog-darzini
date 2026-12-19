@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd from "./components/JsonLd";
 import { homeGraph } from "./data/seo";
+import { alternatesFor } from "./data/metadata";
 import AudioEffectsLogo from "./components/AudioEffectsLogo";
 import ChordSynth from "./components/ChordSynth";
 import ThemeToggle from "./components/ThemeToggle";
@@ -20,7 +21,7 @@ import {
 } from "./data/profile";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/" },
+  alternates: alternatesFor(""),
 };
 
 function SectionHeading({ index, title }: { index: string; title: string }) {

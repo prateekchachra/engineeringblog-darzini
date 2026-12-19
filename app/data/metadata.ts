@@ -22,6 +22,21 @@ export const author = {
  *
  * Everything a crawler reads is therefore set here, in one place, per post.
  */
+/**
+ * Canonical plus the feed, together.
+ *
+ * Next replaces `alternates` wholesale when a page declares it, exactly as it
+ * does with `openGraph`. Every page here sets a canonical, so each one was
+ * dropping the layout's RSS autodiscovery link without saying so. Building
+ * both from one helper is the only way they stay in step.
+ */
+export function alternatesFor(path: string): Metadata["alternates"] {
+  return {
+    canonical: `${siteUrl}${path}`,
+    types: { "application/rss+xml": `${siteUrl}/feed.xml` },
+  };
+}
+
 export function postMetadata(slug: string): Metadata {
   const post = getPost(slug);
   if (!post) {
@@ -35,7 +50,7 @@ export function postMetadata(slug: string): Metadata {
     description: post.excerpt,
     keywords: post.tags,
     authors: [author],
-    alternates: { canonical: url },
+    alternates: alternatesFor(`/writing/${slug}`),
     openGraph: {
       type: "article",
       url,

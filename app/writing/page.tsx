@@ -3,7 +3,7 @@ import Link from "next/link";
 import { posts } from "../data/posts";
 import JsonLd from "../components/JsonLd";
 import { blogGraph } from "../data/seo";
-import { siteName, siteUrl } from "../data/metadata";
+import { alternatesFor, siteName, siteUrl } from "../data/metadata";
 import ThemeToggle from "../components/ThemeToggle";
 
 const title = "Writing";
@@ -13,7 +13,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: `${siteUrl}/writing` },
+  alternates: alternatesFor("/writing"),
   openGraph: {
     type: "website",
     url: `${siteUrl}/writing`,
