@@ -2,8 +2,6 @@ import { posts } from "../data/posts";
 import { profile } from "../data/profile";
 import { siteUrl } from "../data/metadata";
 
-export const dynamic = "force-static";
-
 /**
  * Serves /llms.txt.
  *

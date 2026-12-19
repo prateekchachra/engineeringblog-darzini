@@ -43,8 +43,6 @@ function rfc822(iso: string): string {
   return `${weekday}, ${dd} ${MONTHS[month - 1]} ${year} 09:00:00 GMT`;
 }
 
-export const dynamic = "force-static";
-
 export async function GET() {
   const items = posts
     .map((post) => {
