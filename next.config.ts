@@ -3,6 +3,10 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
+  experimental: {
+    // Set by the 16.4.2 to 16.5.3 security upgrade.
+    agentUpgrade: "security",
+  },
   /**
    * Slugs that were published and then renamed. Both of these were live long
    * enough to be linked, so they redirect rather than 404.
