@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getPost } from "../../data/posts";
 import { postMetadata } from "../../data/metadata";
+import JsonLd from "../../components/JsonLd";
+import { postGraph } from "../../data/seo";
 import { profile } from "../../data/profile";
 import ThemeToggle from "../../components/ThemeToggle";
 import {
@@ -25,6 +27,7 @@ export const metadata: Metadata = postMetadata("learning-rust-by-needing-it");
 export default function Page() {
   return (
     <div className="min-h-screen">
+      <JsonLd schema={postGraph(post)} />
       <header className="sticky top-0 z-50 border-b border-edge bg-background/80 backdrop-blur-md">
         <div className="max-w-2xl mx-auto px-5 sm:px-8 h-14 flex items-center justify-between">
           <Link

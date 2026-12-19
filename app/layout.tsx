@@ -33,6 +33,27 @@ export const metadata: Metadata = {
     "Prateek Chachra",
   ],
   authors: [author],
+  creator: author.name,
+  publisher: author.name,
+  alternates: {
+    types: { "application/rss+xml": `${siteUrl}/feed.xml` },
+  },
+  /**
+   * The defaults are index/follow, but the three max- directives are not on by
+   * default and they are the ones that matter: without them Google truncates
+   * the snippet and shows a thumbnail instead of the OG card.
+   */
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   openGraph: {
     type: "website",
     url: siteUrl,

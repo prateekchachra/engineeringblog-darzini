@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "./components/JsonLd";
+import { homeGraph } from "./data/seo";
 import AudioEffectsLogo from "./components/AudioEffectsLogo";
 import ChordSynth from "./components/ChordSynth";
 import ThemeToggle from "./components/ThemeToggle";
@@ -34,6 +36,7 @@ function SectionHeading({ index, title }: { index: string; title: string }) {
 export default function Home() {
   return (
     <div className="min-h-screen">
+      <JsonLd schema={homeGraph()} />
       {/* Header */}
       <header className="sticky top-0 z-50 border-b border-edge bg-background/80 backdrop-blur-md">
         <div className="max-w-4xl mx-auto px-5 sm:px-8 h-14 flex items-center justify-between">
